@@ -1,0 +1,71 @@
+<!doctype html><html lang=ru><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Александр, с днём рождения!</title>
+<link rel="preload" href="marckscript.woff" as="font" crossorigin>
+<style>
+@font-face{font-family:Marck;src:url(marckscript.woff);font-display:swap}
+@font-face{font-family:Golos;src:url(golostext.woff);font-display:swap}
+body{margin:0;color:#fff9ee;background:#0e131a;font-family:Golos,Arial,sans-serif}
+.cover{min-height:100svh;box-sizing:border-box;display:grid;place-items:center;isolation:isolate;background:radial-gradient(ellipse at 50% 35%,#223341,transparent 72%);padding:48px 4vw 95px;text-align:center}
+svg{fill:none;stroke:currentColor;stroke-width:1.7}
+h1{margin:0;color:#ffab83;font:400 min(17.4vw,126px)/1.13 Marck,cursive;transform:rotate(-3deg)}
+p{margin:clamp(21px,4svh,38px) auto 0;text-wrap:balance}
+.lead{font-size:clamp(21px,5.7vw,35px);line-height:1.25;letter-spacing:-.035em;max-width:24em}
+.note{color:#cad4dd;max-width:29em;font-size:clamp(16px,4.25vw,19px);line-height:1.55}
+a{display:inline-flex;align-items:center;gap:15px;text-decoration:none;color:#191410;background:#ff996f;border-radius:50px;padding:17px 26px;margin-top:clamp(29px,5svh,50px);font-size:17px}
+a:hover{background:#ffb692}
+a svg{width:22px;height:22px}
+.weather{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:-1}
+.weather .bank{position:absolute;left:0;bottom:0;width:100%;height:42px;stroke:none}
+.weather .pine{position:absolute;width:43px;height:65px;bottom:28px;left:1%;stroke:none}
+.weather .right{left:auto;right:1%;width:36px;height:54px}
+.weather .drop{position:absolute;width:var(--w);height:var(--w);bottom:var(--base);margin-left:calc(var(--w) / -2);color:#c9e8ff;stroke-linecap:round;stroke-linejoin:round;animation:fall var(--t) linear var(--d) both}
+.weather .gift{color:#ff995f}
+@keyframes fall{from{transform:translate(9px,-110vh) rotate(-48deg);opacity:.55}to{transform:none;opacity:1}}
+.paused .drop{animation-play-state:paused}
+
+.weather .drift{animation:drift var(--t) linear var(--d) infinite}
+@keyframes drift{
+0%{transform:translate(-6px,-110vh) rotate(-65deg);opacity:.62}
+24%,77%{opacity:.17}
+91%{opacity:.7}
+100%{transform:none;opacity:0}}
+@media(max-width:799px){.weather .pine{width:9vw;max-width:43px}}
+@media(prefers-reduced-motion:reduce){.weather .drop{animation:none}.weather .drift{display:none}}
+.lead,.note{font-size:clamp(18px,4.8vw,25px);max-width:26em;line-height:1.43;letter-spacing:-.02em}.note{margin-top:1em}</style><main class=cover>
+<svg width="0" height="0" style="position:absolute;width:0" aria-hidden="true"><defs>
+<g id="arm"><path d="M12 12V1M9 4l3 3 3-3"/></g>
+<g id="snow"><use href="#arm" transform="rotate(0 12 12)"/><use href="#arm" transform="rotate(60 12 12)"/><use href="#arm" transform="rotate(120 12 12)"/><use href="#arm" transform="rotate(180 12 12)"/><use href="#arm" transform="rotate(240 12 12)"/><use href="#arm" transform="rotate(300 12 12)"/></g>
+<path id="gift" d="M2 8h20v4H2zM4 12v10h16V12M12 8v14M12 8C0 8 5-5 12 8C19-5 24 8 12 8Z"/>
+<g id="tree">
+<path fill="#75afa1" d="M20 1 9 23h5L4 39h6L0 56h40L30 39h6L26 23h5Z"/>
+<path stroke="#fff0bc" stroke-width="1" d="M14 15Q20 22 28 19M10 31Q19 39 31 31M6 46Q21 54 35 47"/>
+<g fill="#ffe4a2"><circle cx="16" cy="17" r="2"/><circle cx="25" cy="20" r="2"/><circle cx="12" cy="32" r="2"/><circle cx="27" cy="33" r="2"/><circle cx="9" cy="47" r="2"/><circle cx="30" cy="49" r="2"/></g>
+<g fill="#ff875c"><circle cx="20" cy="35" r="2"/><circle cx="19" cy="50" r="2"/></g></g>
+</defs></svg><div class="weather" aria-hidden="true">
+<svg class="pine" preserveAspectRatio="xMidYMax meet" viewBox="0 0 40 56"><use href="#tree"/></svg>
+<svg class="pine right" preserveAspectRatio="xMidYMax meet" viewBox="0 0 40 56"><use href="#tree"/></svg>
+<svg class="bank" viewBox="0 0 100 42" preserveAspectRatio="none"><path fill="#d7e9f5" d="M0 42 L0 8.00L1 8.04L2 8.15L3 8.33L4 8.59L5 8.92L6 9.30L7 9.75L8 10.26L9 10.81L10 11.41L11 12.04L12 12.71L13 13.40L14 14.10L15 14.81L16 15.53L17 16.24L18 16.93L19 17.61L20 18.26L21 18.89L22 19.48L23 20.03L24 20.54L25 21.00L26 21.42L27 21.78L28 22.10L29 22.37L30 22.59L31 22.76L32 22.89L33 22.98L34 23.03L35 23.04L36 23.02L37 22.98L38 22.91L39 22.83L40 22.74L41 22.63L42 22.53L43 22.42L44 22.32L45 22.23L46 22.15L47 22.09L48 22.04L49 22.01L50 22.00L51 22.01L52 22.04L53 22.09L54 22.15L55 22.23L56 22.32L57 22.42L58 22.53L59 22.63L60 22.74L61 22.83L62 22.91L63 22.98L64 23.02L65 23.04L66 23.03L67 22.98L68 22.89L69 22.76L70 22.59L71 22.37L72 22.10L73 21.78L74 21.42L75 21.00L76 20.54L77 20.03L78 19.48L79 18.89L80 18.26L81 17.61L82 16.93L83 16.24L84 15.53L85 14.81L86 14.10L87 13.40L88 12.71L89 12.04L90 11.41L91 10.81L92 10.26L93 9.75L94 9.30L95 8.92L96 8.59L97 8.33L98 8.15L99 8.04L100 8.00V42Z"/></svg><svg class="drop snow" viewBox="0 0 24 24" style="left:12.0%;--w:min(13px,6vw);--base:29.29px;--t:15s;--d:-14.0s"><use href="#snow"/></svg><svg class="drop gift" viewBox="0 0 24 24" style="left:17.42857142857143%;--w:min(24px,6vw);--base:24.46px;--t:16s;--d:-2.75s"><use href="#gift"/></svg><svg class="drop snow" viewBox="0 0 24 24" style="left:22.857142857142858%;--w:min(17px,6vw);--base:22.05px;--t:17s;--d:8.5s"><use href="#snow"/></svg><svg class="drop snow" viewBox="0 0 24 24" style="left:28.285714285714285%;--w:min(13px,6vw);--base:19.82px;--t:18s;--d:-6.5s"><use href="#snow"/></svg><svg class="drop snow" viewBox="0 0 24 24" style="left:33.714285714285715%;--w:min(15px,6vw);--base:18.98px;--t:19s;--d:4.75s"><use href="#snow"/></svg><svg class="drop gift" viewBox="0 0 24 24" style="left:39.14285714285714%;--w:min(24px,6vw);--base:18.18px;--t:15s;--d:-5.25s"><use href="#gift"/></svg><svg class="drop snow" viewBox="0 0 24 24" style="left:44.57142857142857%;--w:min(13px,6vw);--base:19.73px;--t:16s;--d:6.0s"><use href="#snow"/></svg><svg class="drop snow" viewBox="0 0 24 24" style="left:50.0%;--w:min(15px,6vw);--base:20.00px;--t:17s;--d:-9.0s"><use href="#snow"/></svg><svg class="drop snow" viewBox="0 0 24 24" style="left:55.42857142857143%;--w:min(17px,6vw);--base:19.73px;--t:18s;--d:2.25s"><use href="#snow"/></svg><svg class="drop gift" viewBox="0 0 24 24" style="left:60.857142857142854%;--w:min(24px,6vw);--base:18.18px;--t:19s;--d:-12.75s"><use href="#gift"/></svg><svg class="drop snow" viewBox="0 0 24 24" style="left:66.28571428571428%;--w:min(15px,6vw);--base:18.98px;--t:15s;--d:3.5s"><use href="#snow"/></svg><svg class="drop snow" viewBox="0 0 24 24" style="left:71.71428571428572%;--w:min(17px,6vw);--base:19.82px;--t:16s;--d:-11.5s"><use href="#snow"/></svg><svg class="drop snow" viewBox="0 0 24 24" style="left:77.14285714285714%;--w:min(13px,6vw);--base:22.05px;--t:17s;--d:-0.25s"><use href="#snow"/></svg><svg class="drop gift" viewBox="0 0 24 24" style="left:82.57142857142857%;--w:min(24px,6vw);--base:24.46px;--t:18s;--d:-15.25s"><use href="#gift"/></svg><svg class="drop snow" viewBox="0 0 24 24" style="left:88.0%;--w:min(17px,6vw);--base:29.29px;--t:19s;--d:-4.0s"><use href="#snow"/></svg><svg class="drop drift snow" viewBox="0 0 24 24" style="left:5%;--base:44px;--w:16px;--t:14s;--d:-8s"><use href="#snow"/></svg><svg class="drop drift snow" viewBox="0 0 24 24" style="left:18%;--base:44px;--w:11px;--t:17s;--d:-3s"><use href="#snow"/></svg><svg class="drop drift gift" viewBox="0 0 24 24" style="left:87%;--base:44px;--w:21px;--t:20s;--d:-16s"><use href="#gift"/></svg><svg class="drop drift snow" viewBox="0 0 24 24" style="left:95%;--base:44px;--w:18px;--t:16s;--d:-5s"><use href="#snow"/></svg><svg class="drop drift snow" viewBox="0 0 24 24" style="left:67%;--base:44px;--w:14px;--t:18s;--d:-12s"><use href="#snow"/></svg><svg class="drop drift gift" viewBox="0 0 24 24" style="left:10%;--base:44px;--w:20px;--t:19s;--d:-2s"><use href="#gift"/></svg><svg class="drop drift snow" viewBox="0 0 24 24" style="left:38%;--base:44px;--w:13px;--t:15s;--d:-14s"><use href="#snow"/></svg><svg class="drop drift snow" viewBox="0 0 24 24" style="left:77%;--base:44px;--w:16px;--t:13s;--d:-10s"><use href="#snow"/></svg><svg class="drop drift snow" viewBox="0 0 24 24" style="left:54%;--base:44px;--w:12px;--t:19s;--d:-6s"><use href="#snow"/></svg></div>
+<article>
+<h1>Александр!</h1>
+<p class="lead">С днём рождения!</p>
+<p class="note">Здесь мы собрали тёплые пожелания, которые ребята из нашей молодёжи успели прислать для тебя.</p><p class="note">А остальные, надеемся, ещё поздравят тебя лично! 😊</p>
+<a href="wishes.html">Открыть пожелания<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12H21M13 4l8 8-8 8"/></svg></a>
+</article></main><script>
+function pauseSnow(){document.documentElement.classList.toggle('paused',document.hidden)}
+document.addEventListener('visibilitychange',pauseSnow)
+pauseSnow()
+const portraits=["portrait-01.webp", "portrait-02.webp", "portrait-03.webp", "portrait-04.webp", "portrait-05.webp", "portrait-06.webp", "portrait-08.webp", "portrait-09.webp", "portrait-10.webp", "portrait-11.webp", "portrait-12.webp", "portrait-13.webp", "portrait-14.webp", "portrait-15.webp", "portrait-16.webp"]
+const warm=[]
+function loadNext(){
+ const url=portraits.shift()
+ if(!url)return
+ const photo=new Image()
+ photo.fetchPriority='low'
+ photo.decoding='async'
+ photo.onload=photo.onerror=loadNext
+ warm.push(photo)
+ photo.src=url
+}
+loadNext()
+loadNext()
+loadNext()
+</script></html>
